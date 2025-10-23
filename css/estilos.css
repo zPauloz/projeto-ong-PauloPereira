@@ -1,0 +1,26 @@
+
+:root{ --primary:#2b7a78; --accent:#f6ae2d; --bg:#f8fafb; --text:#123; }
+*{box-sizing:border-box}
+html,body{height:100%;margin:0;font-family:Inter,system-ui,-apple-system,'Segoe UI',Roboto,Arial; color:var(--text);background:var(--bg)}
+.container{max-width:1100px;margin:0 auto;padding:1rem}
+header{background:white;padding:1rem 0;box-shadow:0 1px 4px rgba(0,0,0,.06)}
+.nav{display:flex;gap:.5rem;align-items:center;flex-wrap:wrap}
+.logo{font-weight:700;color:var(--primary)}
+.nav a{padding:.5rem .75rem;text-decoration:none;border-radius:8px}
+.nav a[aria-current='page']{background:var(--primary);color:white}
+.hero{padding:1.5rem 0}
+.grid{display:grid;gap:1rem}
+.grid-3{grid-template-columns:1fr;}
+@media(min-width:700px){.grid-3{grid-template-columns:repeat(3,1fr)}}
+.card{background:white;padding:1rem;border-radius:10px;box-shadow:0 6px 18px rgba(0,0,0,.04)}
+footer{padding:1rem 0;font-size:.9rem;color:#555}
+form label{display:block;margin-bottom:.25rem;font-weight:600}
+input,textarea,select{width:100%;padding:.6rem;border:1px solid #ddd;border-radius:6px}
+.button{display:inline-block;padding:.6rem 1rem;border-radius:8px;text-decoration:none}
+.btn-primary{background:var(--primary);color:white}
+.lazy{opacity:0;transition:opacity .35s ease-in}
+.lazy.loaded{opacity:1}
+.row{display:flex;gap:1rem;flex-wrap:wrap}
+.col{flex:1}
+.visually-hidden{position:absolute!important;height:1px;width:1px;overflow:hidden;clip:rect(1px,1px,1px,1px);white-space:nowrap}
+.chart-wrap{background:white;padding:1rem;border-radius:10px}
